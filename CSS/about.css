@@ -1,0 +1,151 @@
+:root {
+    --primary-color: #a156d6;
+    --accent-color: #d4af37;
+    --text-color: #333;
+    --bg-color: #faf8fc;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main Title */
+h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-top: 3px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+}
+
+h1::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: var(--accent-color);
+    margin: 10px auto;
+    border-radius: 2px;
+}
+
+/* Content Section */
+.content {
+    max-width: 1000px;
+    margin: 10px auto;
+    padding: 40px 50px;
+    background-color: #fff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    text-align: justify;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.content:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.content b {
+    color: #a156d6;
+}
+
+.content em {
+    color: #d4af37;
+    font-style: italic;
+}
+
+.content p::first-letter {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #a156d6;
+}
+
+.about-cotainer {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 40px;
+    margin: 50px auto;
+    max-width: 1100px;
+    flex-wrap: wrap;
+}
+
+.goals {
+    flex: 1;
+    min-width: 300px;
+}
+
+.goals h2 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    position: relative;
+}
+
+.goals h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--accent-color);
+    margin-top: 5px;
+    border-radius: 3px;
+}
+
+.goals ul {
+    list-style: none;
+    margin-top: 20px;
+    padding: 0;
+}
+
+.goals ul li {
+    background: #fff;
+    margin: 10px 0;
+    padding: 12px 18px;
+    border-left: 5px solid var(--accent-color);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    font-weight: 500;
+    color: #444;
+    transition: 0.3s ease;
+}
+
+.goals ul li:hover {
+    transform: translateX(5px);
+    background: linear-gradient(to right, #fff, #f8f5ff);
+}
+
+.image {
+    flex: 1;
+    min-width: 280px;
+    text-align: center;
+}
+
+.image img {
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Belief Section */
+.Belief {
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--text-color);
+    margin: 60px auto;
+    max-width: 900px;
+    font-weight: 600;
+    padding: 20px;
+    border-top: 2px solid var(--accent-color);
+    border-radius: 20px;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../asset/image/ticktale.png">
+    <title>About us</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="../CSS/about.css">
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <h1>About us</h1>
+
+
+    <div class="content">
+        <p><b>TickTale</b> ,every tick truly tells a tale.
+            We believe that a watch is more than just a timekeeping instrument — it’s a companion that marks
+            moments,
+            achievements,
+            and emotions.
+
+            Born from a vision to redefine elegance, TickTale combines timeless craftsmanship with modern
+            innovation.
+            Each piece
+            reflects precision, sophistication, and the artistry of storytelling through design.
+
+            We draw inspiration from the modern world while honoring the traditions of classic horology. Whether it’s
+            the brushed
+            metal of a dial, the soft elegance of a leather strap, or the precise motion of our movements, every element
+            is designed
+            to endure and enchant.
+            It’s about celebrating life’s milestones, honoring achievements, and preserving emotions within every second
+            that
+            passes.It’s about celebrating
+            Our passion for excellence drives us to create watches that resonate with individuality and purpose.
+            From
+            the gleam of
+            every dial to the rhythm of every tick, <b><em></em>TickTale celebrates the harmony between time and
+                emotion.</p>
+        </b>
+
+    </div>
+
+    <div class="about-cotainer">
+        <div class="goals">
+            <h2>Goals</h2>
+            <ul>
+                <li>🕰️ Craft timeless watches that blend luxury with functionality.</li>
+                <li>💎 Inspire confidence through elegant and durable designs. </li>
+                <li>🌍 Expand globally while preserving our artisanal craftsmanship.</li>
+                <li>💬 Build emotional connections with customers through storytelling.</li>
+                <li>♻️ Adopt sustainable practices in materials and production.</li>
+            </ul>
+        </div>
+        <div class="image">
+            <img src="../asset/image/citi.jpg" alt="">
+        </div>
+    </div>
+
+    <div class="Belief">
+        Our Belief
+        At TickTale, we don’t just create watches — <em>we create moments. </em>
+        Because in the world of TickTale, <b>Every tick tells a tale.</b>
+    </div>
+
+
+
+    <div id="footer"></div>
+
+
+    <script>
+        fetch("navbarheader.html")
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById("header").innerHTML = data;
+            });
+        fetch("footer.html")
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById("footer").innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

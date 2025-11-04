@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../asset/image/ticktale.png">
+    <title>service page</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="../CSS/service.css">
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <h1>Our Service</h1>
+
+    <div class="service-container">
+
+        <div class="service-content">
+            <p>TickTale, we believe that every timepiece deserves more than admiration — it deserves care, precision,
+                and
+                personalization. From offering premium collections that blend timeless craftsmanship with modern design,
+                to
+                providing
+                custom engraving that makes every watch uniquely yours, our services are designed to celebrate
+                individuality and
+                elegance.
+
+                Beyond creation, we ensure that your journey with TickTale continues through expert maintenance, global
+                delivery,
+                and
+                dedicated customer support. Whether it’s restoring a treasured classic or gifting a new story, TickTale
+                stands for
+                reliability, artistry, and the rhythm of time that defines you.</p>
+        </div>
+
+        <div class="service-img">
+            <img src="../asset/image/service.webp" alt="">
+        </div>
+
+    </div>
+
+    <h1>Brand we Service</h1>
+    <div class="service-logo">
+        <div class="watch-logo"><img src="../asset/image/titan.png" alt=""></div>
+        <div class="watch-logo"><img src="../asset/image/Timex.png" alt=""></div>
+        <div class="watch-logo"><img src="../asset/image/guess.png" alt=""></div>
+        <div class="watch-logo"><img src="../asset/image/rolex.png" alt=""></div>
+        <div class="watch-logo"><img src="../asset/image/versace.png" alt=""></div>
+        <div class="watch-logo"><img src="../asset/image/aigner.png" alt=""></div>
+        <div class="watch-logo"><img src="../asset/image/citizen.png" alt=""></div>
+        <div class="watch-logo"><img src="../asset/image/fastrack.png" alt=""></div>
+        <div class="watch-logo"><img src="../asset/image/police.png" alt=""></div>
+    </div>
+
+
+
+
+    <div id="footer"></div>
+
+
+    <script>
+        fetch("navbarheader.html")
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById("header").innerHTML = data;
+            });
+        fetch("footer.html")
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById("footer").innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>
